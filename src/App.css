@@ -1,0 +1,36 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+.accordion-button {
+    font-weight: 600 !important;
+}
+
+.register-btn {
+    background-color: #204c9d;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    padding: 3px 27px 8px 30px;
+}
+.accordion-button:not(.collapsed) {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.accordion-button {
+    background-color: transparent !important;
+}
+
+.custom-card-text {
+    font-size: 14px;
+    padding: 10px 20px;
+    border-top: 1px solid #cccccc4c;
+    border-bottom: 1px solid #cccccc4c;
+}
